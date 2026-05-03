@@ -1,0 +1,21 @@
+<div class="tabs">
+  <button
+    (click)="selectTab('employee')"
+    [class.active]="selectedTab === 'employee'">
+    Employees
+  </button>
+
+  <button
+    (click)="selectTab('department')"
+    [class.active]="selectedTab === 'department'">
+    Departments
+  </button>
+
+  <button class="btn btn-danger" (click)="logout()">Logout</button>
+</div>
+
+<div class="tab-content">
+  <app-employee *ngIf="selectedTab === 'employee'"></app-employee>
+  <app-department *ngIf="selectedTab === 'department'"></app-department>
+</div>
+``

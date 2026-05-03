@@ -1,0 +1,27 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <h4 class="auth-title">Sign Up</h4>
+
+    <form>
+      <input type="text" class="form-control" name="name" [(ngModel)]="signupData.name" placeholder="Enter your name" />
+      <input type="email" class="form-control" name="email" [(ngModel)]="signupData.email"
+        placeholder="Enter your email" />
+      <input type="password" class="form-control" name="password" [(ngModel)]="signupData.password"
+        placeholder="Create a password" />
+
+
+      <button class="btn btn-success" (click)="register()">Sign Up</button>
+
+      <div class="already-account">
+        Already have an account?
+      </div>
+
+      <button type="button" class="btn btn-link login-btn" routerLink="/login">
+        Login
+      </button>
+
+    </form>
+  </div>
+</div>
+
+

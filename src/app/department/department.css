@@ -1,0 +1,183 @@
+
+/* ------------------------ */
+/* GENERAL LAYOUT           */
+/* ------------------------ */
+
+/* .container {
+  max-width: 1300px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.col-8 {
+  width: 66%;
+}
+
+.col-4 {
+  width: 32%;
+}
+
+/* ------------------------ */
+/* CARD                     */
+/* ------------------------ */
+
+/*.card {
+  background: #ffc107;      /* Yellow background */
+  /*padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.card h4 {
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* ------------------------ */
+/* TABLE                    */
+/* ------------------------ */
+
+/*table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+thead {
+  background: #1f1f1f;
+  color: white;
+}
+
+thead th {
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+tbody tr:hover {
+  background: #f4f4f4;
+}
+
+/* ------------------------ */
+/* BADGES                   */
+/* ------------------------ */
+
+/*/*.badge {
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.bg-success {
+  background-color: #198754;
+  color: white;
+}
+
+.bg-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* ------------------------ */
+/* BUTTONS                  */
+/* ------------------------ */
+
+/*.btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #0d6efd;
+  color: white;
+}
+
+.btn-danger {
+  background: #dc3545;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.ms-1 {
+  margin-left: 8px;
+}
+
+/* ------------------------ */
+/* FORM                     */
+/* ------------------------ */
+
+/*form label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  display: block;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+form input:focus,
+form select:focus {
+  outline: none;
+  border: 1px solid #0d6efd;
+  box-shadow: 0 0 3px rgba(13,110,253,0.4);
+}
+
+form button {
+  width: 100%;
+  padding: 10px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 600;
+} */
+
+
+.form-actions {
+  margin-top: 12px;
+}
+
+.form-actions .btn-primary {
+  font-weight: 500;
+}
+
+.form-actions .btn-secondary {
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.form-actions .btn-secondary:hover {
+  background-color: rgb(20, 90, 194);
+  color: white;
+}
+

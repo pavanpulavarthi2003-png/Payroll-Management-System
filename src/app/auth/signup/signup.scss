@@ -1,0 +1,94 @@
+/* Page background */
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8f9fa, #e3f2fd);
+}
+
+/* Signup Card */
+.auth-card {
+  width: 380px;
+  padding-top: 1px;
+  padding-bottom: 20px;
+  padding-left: 30px;
+  padding-right: 40px;
+  background-color: #e0c212;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Sign Up Title */
+.auth-title {
+  text-align: center;
+  font-weight: 700;          /* ✅ bolder */
+  font-size: 2.0rem;         /* ✅ increased font size */
+  margin-bottom: 20px;
+}
+
+/* Field labels */
+label {
+  font-weight: 500;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Form inputs */
+.form-control {
+  width: 100%;
+  height: 42px;
+  border-radius: 6px;
+  margin-bottom: 10px;       /* ✅ 10px gap between fields */
+  border: 1px solid #ced4da;
+  color: black;
+  background-color: #d4e8e9;
+  padding-left: 10px;
+}
+
+/* Sign Up button */
+
+.btn-success {
+  width: 20%;
+  font-weight: 500;
+  margin-top: 15px;
+  display: block;          /* ✅ required for centering */
+  margin-left: auto;
+  margin-right: auto;      /* ✅ centers the button */
+}
+
+.btn-success:hover {
+  background-color: #11569b; /* ✅ darker green on hover */
+  color: white;              /* ✅ white text on hover */
+}
+
+
+.already-account {
+  margin-top: 10px;        
+  //text-align: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+
+.login-btn {
+  display: block;
+  margin: 4px auto 0;      
+  font-weight: 500;
+  padding: 5px;
+}
+
+.login-btn:hover {
+  text-decoration: underline;
+  background-color: #11569b; /* Light blue background on hover */
+  color: white; /* White text on hover */
+  padding: 5px;
+}
+
+
+/* Login redirect link */
+.btn-link {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 500;
+}
